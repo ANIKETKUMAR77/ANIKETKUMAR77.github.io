@@ -3,353 +3,574 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aniket Kumar | Software Engineer & AI Developer</title>
-    
-    <!-- SEO & Meta Tags -->
-    <meta name="description" content="Portfolio of Aniket Kumar, a Full Stack Developer & AI Engineer specializing in Python, PyTorch, React, and scalable backend architectures.">
-    <meta name="keywords" content="Aniket Kumar, Full Stack Developer, AI Engineer, Machine Learning, Python, PyTorch, NIT Nagpur">
+    <title>Aniket Kumar | AI/ML Engineer &amp; Backend Developer</title>
+
+    <meta name="description" content="Portfolio of Aniket Kumar — M.Tech CSE at VNIT Nagpur. LLM fine-tuning (QLoRA/DoRA), NLP, biometric AI systems, FastAPI and PostgreSQL backends.">
+    <meta name="keywords" content="Aniket Kumar, AI Engineer, LLM Fine-Tuning, QLoRA, DoRA, NLP, Python, PyTorch, FastAPI, VNIT Nagpur">
     <meta name="author" content="Aniket Kumar">
-    <meta name="theme-color" content="#2563EB">
-    
-    <!-- Modern Tech Fonts: Plus Jakarta Sans for headings, Inter for body -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
-    <!-- Libraries -->
-    <script src="https://unpkg.com/scrollreveal"></script>
+    <meta name="theme-color" content="#07090F">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    
+
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <!-- Subtle Background Elements -->
-    <div class="bg-shape shape-1"></div>
-    <div class="bg-shape shape-2"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow glow-1" aria-hidden="true"></div>
+    <div class="bg-glow glow-2" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
 
+    <!-- HEADER -->
     <header class="header">
-        <a href="#home" class="logo">Aniket<span class="dot"> Kumar</span></a>
-        <i class='bx bx-menu' id="menu-icon"></i>
+        <a href="#home" class="logo"><span class="logo-mark">AK</span><span>Aniket<span class="accent">.</span></span></a>
         <nav class="navbar">
             <a href="#home" class="active">Home</a>
             <a href="#about">About</a>
-            <a href="#experience">Experience</a>
+            <a href="#research">Research</a>
             <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
             <a href="#skills">Skills</a>
             <a href="#contact">Contact</a>
         </nav>
+        <a href="#contact" class="btn btn-primary btn-sm header-cta">Hire Me</a>
+        <button class="menu-btn" id="menu-icon" aria-label="Toggle menu"><i class="bx bx-menu"></i></button>
     </header>
 
-    <!-- HERO SECTION -->
+    <main>
+    <!-- HERO -->
     <section class="home" id="home">
-        <div class="home-content">
-            <div class="badge-pill">🚀 Open to new opportunities</div>
+        <div class="home-content reveal">
+            <div class="badge-pill"><span class="pulse"></span> Open to internships &amp; full-time roles</div>
             <h1>Hi, I'm <span class="gradient-text">Aniket Kumar</span></h1>
-            <h3>Building <span class="multiple-text"></span></h3>
-            <p>I am a software engineer specializing in intelligent AI models. I transform complex engineering challenges into fast, secure, and production-ready applications.</p>
-            
+            <h2 class="typed-line">I build <span class="multiple-text"></span></h2>
+            <p class="lead">M.Tech CSE student at <strong>VNIT Nagpur</strong> working on parameter-efficient LLM fine-tuning, NLP and biometric AI, with the backend skills (FastAPI, PostgreSQL, Linux) to ship them to production.</p>
+
             <div class="cta-group">
-                <a href="#projects" class="btn btn-primary">View Projects <i class='bx bx-right-arrow-alt'></i></a>
-                <a href="https://drive.google.com/drive/folders/14VWU4oab7CG2sgbU1gqguyiqPGW5reyu?usp=sharing" class="btn btn-secondary" target="_blank" aria-label="Download CV"><i class='bx bx-download'></i> Download CV</a>
+                <a href="#projects" class="btn btn-primary">View Projects <i class="bx bx-right-arrow-alt"></i></a>
+                <a href="https://drive.google.com/drive/folders/14VWU4oab7CG2sgbU1gqguyiqPGW5reyu?usp=sharing" class="btn btn-ghost" target="_blank" rel="noopener"><i class="bx bx-download"></i> Download CV</a>
             </div>
 
             <div class="social-media">
-                <a href="https://github.com/ANIKETKUMAR77" target="_blank" aria-label="GitHub"><i class='bx bxl-github'></i></a>
-                <a href="https://www.linkedin.com/in/aniket-kumar-50705b1a7/" target="_blank" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/ANIKETKUMAR77" target="_blank" rel="noopener" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+                <a href="https://www.linkedin.com/in/aniket-kumar-50705b1a7/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                <a href="mailto:aniket7720kumar@gmail.com" aria-label="Email"><i class="bx bx-envelope"></i></a>
             </div>
         </div>
 
-        <div class="home-img">
-            <div class="img-wrapper">
-                <img src="pic1.png" alt="Aniket Kumar Profile">
-                <!-- Floating Tech Icons -->
-                <div class="float-icon icon-1"><i class='bx bxl-python'></i></div>
-                <div class="float-icon icon-2"><i class='bx bx-data'></i></div>
-                <div class="float-icon icon-3"><i class='bx bx-code-alt'></i></div>
+        <div class="home-img reveal">
+            <div class="img-ring">
+                <div class="img-wrapper">
+                    <img src="pic1.png" alt="Aniket Kumar">
+                </div>
+                <div class="float-chip chip-1"><i class="bx bxl-python"></i> PyTorch</div>
+                <div class="float-chip chip-2"><i class="bx bx-brain"></i> QLoRA · DoRA</div>
+                <div class="float-chip chip-3"><i class="bx bx-data"></i> PostgreSQL</div>
             </div>
+        </div>
+
+        <div class="hero-stats reveal">
+            <div class="hero-stat"><span class="num" data-count="83.79" data-decimals="2">0</span><span class="suffix">%</span><p>LLM accuracy on CyberMetric</p></div>
+            <div class="hero-stat"><span class="num" data-count="94.39" data-decimals="2">0</span><p>GATE CS 2025 percentile</p></div>
+            <div class="hero-stat"><span class="num" data-count="350">0</span><span class="suffix">+</span><p>LeetCode problems solved</p></div>
+            <div class="hero-stat"><span class="num" data-count="40">0</span><span class="suffix">%</span><p>Inference latency cut</p></div>
         </div>
     </section>
 
-    <!-- ABOUT SECTION -->
+    <!-- ABOUT + EDUCATION -->
     <section class="about" id="about">
-        <div class="section-header">
-            <span class="sub-heading">My Background</span>
+        <div class="section-header reveal">
+            <span class="sub-heading">01 — About</span>
             <h2 class="heading">Engineering Journey</h2>
         </div>
-        <div class="about-container modern-card">
-            <div class="about-text">
-                <p>Currently pursuing an M.Tech in Computer Science at <strong>NIT Nagpur</strong>, I bridge the gap between advanced machine learning concepts and robust full-stack development.</p>
-                <p>My development philosophy centers on writing clean, scalable, and maintainable code. Whether orchestrating a Supabase backend with Role-Based Access Control or training a ResNet50 model for computer vision, I focus on delivering end-to-end solutions that make a tangible impact.</p>
-                <div class="stats-grid">
-                    <div class="stat-box">
-                        <div class="stat-icon"><i class='bx bx-trophy'></i></div>
-                        <h3>94.39</h3>
-                        <p>GATE CS Percentile</p>
+
+        <div class="about-grid">
+            <div class="card about-text reveal">
+                <p>I'm a Computer Science post-graduate student at <strong>Visvesvaraya National Institute of Technology, Nagpur</strong>, working where machine learning research meets backend engineering.</p>
+                <p>My current research is fine-tuning <strong>Llama 3.1 8B</strong> as a cybersecurity assistant using 4-bit quantization and QLoRA / DoRA adapters. Before that I built a face-and-voice biometric attendance system and an NLP-based ATS resume scorer, both deployed and live.</p>
+                <p>I care about reproducibility, clean APIs, and a strong base in DSA, OS, Computer Networks, DBMS and OOP.</p>
+                <div class="about-tags">
+                    <span><i class="bx bx-map"></i> Roorkee, Uttarakhand</span>
+                    <span><i class="bx bx-code-alt"></i> C++ · Python · SQL</span>
+                    <span><i class="bx bx-terminal"></i> Linux</span>
+                </div>
+            </div>
+
+            <div class="edu-list">
+                <div class="card edu-card reveal">
+                    <div class="edu-icon"><i class="bx bxs-graduation"></i></div>
+                    <div>
+                        <span class="edu-date">2025 – 2027 (Expected)</span>
+                        <h3>M.Tech, Computer Science &amp; Engineering</h3>
+                        <p>Visvesvaraya National Institute of Technology (VNIT), Nagpur</p>
+                        <span class="edu-score">75%</span>
                     </div>
-                    <div class="stat-box">
-                        <div class="stat-icon"><i class='bx bx-code-block'></i></div>
-                        <h3>250+</h3>
-                        <p>LeetCode Solved</p>
-                    </div>
-                    <div class="stat-box">
-                        <div class="stat-icon"><i class='bx bx-briefcase'></i></div>
-                        <h3>1+</h3>
-                        <p>Years Enterprise Exp.</p>
+                </div>
+                <div class="card edu-card reveal">
+                    <div class="edu-icon"><i class="bx bx-book-open"></i></div>
+                    <div>
+                        <span class="edu-date">2019 – 2023</span>
+                        <h3>B.Tech, Computer Science &amp; Engineering</h3>
+                        <p>Institute of Technology, Gopeshwar, Uttarakhand</p>
+                        <span class="edu-score">72.5%</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- EXPERIENCE SECTION -->
+    <!-- RESEARCH -->
+    <section class="research" id="research">
+        <div class="section-header reveal">
+            <span class="sub-heading">02 — Research</span>
+            <h2 class="heading">Current Research</h2>
+        </div>
+
+        <article class="card research-card reveal">
+            <div class="research-main">
+                <div class="project-meta">
+                    <span class="project-badge"><i class="bx bx-shield-quarter"></i> LLM · Cybersecurity</span>
+                    <span class="project-date">June 2026 – Present</span>
+                </div>
+                <h3 class="project-title">Cybersecurity AI Assistant</h3>
+                <p class="project-sub">Parameter-efficient fine-tuning of Llama 3.1 8B Instruct</p>
+                <ul class="feature-list">
+                    <li>Built a cybersecurity LLM fine-tuning pipeline with <strong>4-bit quantization</strong> and parameter-efficient adapters, comparing QLoRA and QDoRA-style adaptation.</li>
+                    <li>Prepared a reproducible instruction-tuning dataset from <strong>CyberMetric + Trendyol</strong>, with group-aware splits, tokenizer audits and assistant-only loss masking.</li>
+                    <li>Built validation and evaluation pipelines with checkpoint checks, dataset hash verification and per-question prediction logs.</li>
+                </ul>
+                <div class="tech-stack">
+                    <span>Python</span><span>PyTorch</span><span>HF Transformers</span><span>PEFT</span><span>QLoRA</span><span>DoRA</span><span>Llama 3.1 8B</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/ANIKETKUMAR77/Cybersecurity-AI-Assistant" class="btn btn-ghost" target="_blank" rel="noopener"><i class="bx bxl-github"></i> Source</a>
+                </div>
+            </div>
+            <div class="research-metric">
+                <div class="gauge" style="--val: 83.79">
+                    <svg viewBox="0 0 120 120" aria-hidden="true">
+                        <circle cx="60" cy="60" r="52" class="gauge-track"/>
+                        <circle cx="60" cy="60" r="52" class="gauge-fill"/>
+                    </svg>
+                    <div class="gauge-label"><strong>83.79%</strong><span>accuracy</span></div>
+                </div>
+                <p class="metric-note"><strong>853 / 1,018</strong> held-out CyberMetric test questions, using deterministic generation and a conservative answer parser.</p>
+            </div>
+        </article>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+        <div class="section-header reveal">
+            <span class="sub-heading">03 — Projects</span>
+            <h2 class="heading">Featured Projects</h2>
+        </div>
+
+        <div class="projects-container">
+            <!-- Project 1: InstantMARK -->
+            <article class="card project-card reveal">
+                <div class="project-visual">
+                    <div class="browser">
+                        <div class="browser-bar"><span></span><span></span><span></span><div class="browser-url">instantmark · face + voice verification</div></div>
+                        <div class="im-mock">
+                            <div class="im-face">
+                                <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                                <svg viewBox="0 0 100 120" class="face-svg" aria-hidden="true">
+                                    <path class="face-outline" d="M50 8c-20 0-33 15-33 38 0 14 3 26 9 36 6 10 14 18 24 18s18-8 24-18c6-10 9-22 9-36C83 23 70 8 50 8z"/>
+                                    <path class="face-line" d="M32 44q8-5 15 0M53 44q8-5 15 0M50 50v18l-5 4M40 84q10 7 20 0"/>
+                                    <g class="lm"><circle cx="36" cy="48" r="1.6"/><circle cx="43" cy="48" r="1.6"/><circle cx="57" cy="48" r="1.6"/><circle cx="64" cy="48" r="1.6"/><circle cx="50" cy="58" r="1.6"/><circle cx="45" cy="72" r="1.6"/><circle cx="55" cy="72" r="1.6"/><circle cx="40" cy="84" r="1.6"/><circle cx="60" cy="84" r="1.6"/><circle cx="50" cy="87" r="1.6"/><circle cx="24" cy="60" r="1.6"/><circle cx="76" cy="60" r="1.6"/><circle cx="50" cy="100" r="1.6"/></g>
+                                </svg>
+                                <span class="face-scan"></span>
+                                <span class="face-tag">128-d embedding</span>
+                            </div>
+                            <div class="im-panel">
+                                <div class="im-step"><span class="im-label"><i class="bx bx-face"></i> Face · dlib + SVM</span><div class="bar"><i style="--w: 97%"></i></div></div>
+                                <div class="im-step"><span class="im-label"><i class="bx bx-microphone"></i> Voice · Resemblyzer</span>
+                                    <div class="wave"><i style="--d:0.00s;--h:30%"></i><i style="--d:0.07s;--h:55%"></i><i style="--d:0.14s;--h:80%"></i><i style="--d:0.21s;--h:45%"></i><i style="--d:0.28s;--h:95%"></i><i style="--d:0.35s;--h:60%"></i><i style="--d:0.42s;--h:35%"></i><i style="--d:0.49s;--h:70%"></i><i style="--d:0.56s;--h:90%"></i><i style="--d:0.63s;--h:50%"></i><i style="--d:0.70s;--h:25%"></i><i style="--d:0.77s;--h:65%"></i><i style="--d:0.84s;--h:85%"></i><i style="--d:0.91s;--h:40%"></i><i style="--d:0.98s;--h:75%"></i><i style="--d:0.05s;--h:55%"></i><i style="--d:0.12s;--h:30%"></i><i style="--d:0.19s;--h:60%"></i><i style="--d:0.26s;--h:45%"></i><i style="--d:0.33s;--h:20%"></i></div>
+                                </div>
+                                <div class="im-step"><span class="im-label"><i class="bx bx-qr"></i> Session QR</span><div class="bar"><i style="--w: 100%"></i></div></div>
+                                <div class="im-verdict"><i class="bx bxs-check-circle"></i><div><strong>Marked present</strong><span>2-factor verified · RBAC logged</span></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-meta">
+                        <span class="project-badge"><i class="bx bx-face"></i> Biometric AI</span>
+                        <span class="project-date">Feb 2026 – May 2026</span>
+                    </div>
+                    <h3 class="project-title">InstantMARK</h3>
+                    <p class="project-sub">Face and voice biometric attendance system</p>
+                    <ul class="feature-list">
+                        <li>Two-factor identification: <strong>dlib face embeddings + SVM</strong> classification combined with <strong>Resemblyzer</strong> voice embeddings.</li>
+                        <li>Supabase PostgreSQL backend with <strong>role-based access control</strong> for students, teachers and admins.</li>
+                        <li>Batch-image processing and optimized image handling cut inference latency by <strong>~40%</strong> in testing.</li>
+                        <li>Dynamic QR-based onboarding and attendance flows, tested with <strong>100+ simulated users</strong>.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span>Python</span><span>dlib</span><span>scikit-learn</span><span>Supabase</span><span>Streamlit</span><span>librosa</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://13.232.96.133/" class="btn btn-primary" target="_blank" rel="noopener"><i class="bx bx-link-external"></i> Live App</a>
+                        <a href="https://github.com/ANIKETKUMAR77/InstantMARK" class="btn btn-ghost" target="_blank" rel="noopener"><i class="bx bxl-github"></i> Source</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2: ATS Resume Scorer -->
+            <article class="card project-card reverse reveal">
+                <div class="project-visual">
+                    <div class="browser">
+                        <div class="browser-bar"><span></span><span></span><span></span><div class="browser-url">ats-scorer · live</div></div>
+                        <div class="ats-mock">
+                            <div class="ats-score">
+                                <div class="gauge gauge-sm" style="--val: 87">
+                                    <svg viewBox="0 0 120 120" aria-hidden="true">
+                                        <circle cx="60" cy="60" r="52" class="gauge-track"/>
+                                        <circle cx="60" cy="60" r="52" class="gauge-fill"/>
+                                    </svg>
+                                    <div class="gauge-label"><strong>87</strong><span>ATS score</span></div>
+                                </div>
+                            </div>
+                            <div class="ats-bars">
+                                <div class="ats-row"><span>Keywords &amp; Skills</span><div class="bar"><i style="--w: 92%"></i></div></div>
+                                <div class="ats-row"><span>Semantic Match</span><div class="bar"><i style="--w: 84%"></i></div></div>
+                                <div class="ats-row"><span>Formatting</span><div class="bar"><i style="--w: 88%"></i></div></div>
+                                <div class="ats-row"><span>Content Quality</span><div class="bar"><i style="--w: 76%"></i></div></div>
+                                <div class="ats-row"><span>ATS Compatibility</span><div class="bar"><i style="--w: 95%"></i></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-meta">
+                        <span class="project-badge"><i class="bx bx-file-find"></i> NLP</span>
+                        <span class="project-date">Sep 2025 – Jan 2026</span>
+                    </div>
+                    <h3 class="project-title">ATS Resume Scorer</h3>
+                    <p class="project-sub">AI-powered resume analysis against job descriptions</p>
+                    <ul class="feature-list">
+                        <li>Scores resumes against job descriptions using <strong>keyword matching, semantic similarity</strong> and skill validation.</li>
+                        <li>Uses <strong>all-MiniLM-L6-v2</strong> sentence embeddings, spaCy and scikit-learn to match resumes to job requirements.</li>
+                        <li>Weighted scoring across formatting, skills, content quality and ATS compatibility, with prioritized fixes.</li>
+                        <li>Processes PDF and DOCX resumes and produces score breakdowns and downloadable reports.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span>Python</span><span>FastAPI</span><span>Streamlit</span><span>Sentence Transformers</span><span>spaCy</span><span>PyMuPDF</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://13-127-99-183.sslip.io/" class="btn btn-primary" target="_blank" rel="noopener"><i class="bx bx-link-external"></i> Live App</a>
+                        <a href="https://github.com/ANIKETKUMAR77/ATS_SCORER" class="btn btn-ghost" target="_blank" rel="noopener"><i class="bx bxl-github"></i> Source</a>
+                    </div>
+                </div>
+            </article>
+            <!-- Project 3: Andaaz Se (Winter Hacks) -->
+            <article class="card project-card reveal">
+                <div class="project-visual">
+                    <a class="cert-frame" href="certificates/winter-hacks-2026.png" target="_blank" rel="noopener" aria-label="Open Winter Hacks certificate">
+                        <span class="cert-ribbon"><i class="bx bx-award"></i> Winter Hacks 2026 · Certificate</span>
+                        <img src="certificates/winter-hacks-2026.png" alt="Certificate of Participation, Winter Hacks 2026 by WeMakeDevs and AWS Builder Center" loading="lazy">
+                        <span class="cert-zoom"><i class="bx bx-expand-alt"></i> View full certificate</span>
+                    </a>
+                </div>
+                <div class="project-content">
+                    <div class="project-meta">
+                        <span class="project-badge badge-hack"><i class="bx bx-trophy"></i> Hackathon · AI Agents</span>
+                        <span class="project-date">Dec 2026</span>
+                    </div>
+                    <h3 class="project-title">Andaaz Se</h3>
+                    <p class="project-sub">Family-recipe cooking companion · Winter Hacks, WeMakeDevs × AWS</p>
+                    <ul class="feature-list">
+                        <li>Built at <strong>Winter Hacks</strong> (Bharat Builds Tour, Event 03), with teammate Raja Kuppa.</li>
+                        <li>Multi-agent system on <strong>AWS Strands Agents</strong>: a "Dadi" orchestrator hands each message to CookingCoach, PanGuide (camera) or RecipeReader.</li>
+                        <li>Turns voice notes, videos and text in <strong>English, Hindi and Telugu</strong> into guided recipes, using local Whisper and Qwen3-VL 2B.</li>
+                        <li>Recipe amounts always come from tested code, never from the model, backed by <strong>91 automated tests</strong>. Amazon Bedrock, Transcribe and S3 are integrated with least-privilege IAM.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span>Node.js</span><span>Strands Agents</span><span>AWS SDK</span><span>Bedrock</span><span>Whisper</span><span>llama.cpp</span><span>Playwright</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/ANIKETKUMAR77/Andaaz-se" class="btn btn-primary" target="_blank" rel="noopener"><i class="bx bxl-github"></i> Source</a>
+                        <a href="certificates/winter-hacks-2026.png" class="btn btn-ghost" target="_blank" rel="noopener"><i class="bx bx-award"></i> Certificate</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 4: Crop Disease Detection -->
+            <article class="card project-card reverse reveal">
+                <div class="project-visual">
+                    <div class="browser">
+                        <div class="browser-bar"><span></span><span></span><span></span><div class="browser-url">crop-disease · live</div></div>
+                        <div class="crop-mock">
+                            <div class="leaf-box"><i class="bx bxs-leaf"></i><span class="scan-line"></span></div>
+                            <div class="crop-result">
+                                <span class="crop-label">Prediction</span>
+                                <strong>Tomato · Late blight</strong>
+                                <span class="crop-type">Fungal disease</span>
+                                <div class="ats-row"><span>Model validation accuracy</span><div class="bar"><i style="--w: 96.65%"></i></div></div>
+                                <div class="crop-chips"><span>38 classes</span><span>ResNet50</span><span>EN · हिन्दी</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-meta">
+                        <span class="project-badge"><i class="bx bx-leaf"></i> Computer Vision</span>
+                        <span class="project-date">Jan 2026 – Mar 2026</span>
+                    </div>
+                    <h3 class="project-title">Smart Agriculture</h3>
+                    <p class="project-sub">Crop disease classification and treatment recommendation</p>
+                    <ul class="feature-list">
+                        <li>Fine-tuned a <strong>ResNet50</strong> in PyTorch to classify <strong>38 crop disease classes</strong> across 14 plants, reaching <strong>96.65% accuracy</strong>.</li>
+                        <li>Used transfer learning with a frozen backbone, a trainable last block, strong augmentation and mixed-precision training.</li>
+                        <li>Serves predictions through a <strong>Flask REST API</strong> with disease type, description and treatment advice in English and Hindi.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span>PyTorch</span><span>ResNet50</span><span>Flask</span><span>OpenCV</span><span>JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://crop-disease-deection.onrender.com/" class="btn btn-primary" target="_blank" rel="noopener"><i class="bx bx-link-external"></i> Live App</a>
+                        <a href="https://github.com/ANIKETKUMAR77/crop_disease_deection" class="btn btn-ghost" target="_blank" rel="noopener"><i class="bx bxl-github"></i> Source</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
     <section class="experience" id="experience">
-        <div class="section-header">
-            <span class="sub-heading">Career Path</span>
+        <div class="section-header reveal">
+            <span class="sub-heading">04 — Experience</span>
             <h2 class="heading">Professional Experience</h2>
         </div>
         <div class="timeline">
-            <div class="timeline-item modern-card">
+            <div class="timeline-item reveal">
                 <div class="timeline-dot"></div>
-                <div class="timeline-date">July 2023 - August 2024</div>
-                <div class="timeline-content">
+                <div class="card timeline-card">
+                    <div class="project-meta">
+                        <span class="project-badge"><i class="bx bx-briefcase"></i> Full-time</span>
+                        <span class="project-date">July 2023 – August 2024</span>
+                    </div>
                     <h3>WordPress Development Lead</h3>
                     <h4>EAD Educational Group, Dehradun</h4>
-                    <ul>
-                        <li>Designed and deployed production-ready, highly optimized enterprise websites using custom themes and advanced SEO architectures.</li>
-                        <li>Managed core technology stacks including HTML5, CSS3, JavaScript, and PostgreSQL database integration.</li>
-                        <li>Successfully delivered platforms like Tejash Defence Academy and Kedar Publication with 99.9% uptime.</li>
+                    <ul class="feature-list">
+                        <li>Designed and deployed production websites with custom themes and SEO-focused structure.</li>
+                        <li>Worked across HTML5, CSS3, JavaScript and PostgreSQL integration.</li>
+                        <li>Delivered platforms including Tejash Defence Academy and Kedar Publication with 99.9% uptime.</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- FEATURED PROJECTS SECTION -->
-    <section class="projects" id="projects">
-        <div class="section-header">
-            <span class="sub-heading">My Portfolio</span>
-            <h2 class="heading">Featured Projects</h2>
-        </div>
-        <div class="projects-container">
-            
-            <!-- Project 1: InstantMARK -->
-            <div class="project-card modern-card">
-                <div class="project-video">
-                    <div class="video-wrapper">
-                   <iframe src="https://www.youtube-nocookie.com/embed/FdgrE-RaLDU?controls=0&autoplay=1&mute=1&loop=1&playlist=FdgrE-RaLDU" title="InstantMARK Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <div class="project-badge">AI / Security</div>
-                    <h3 class="project-title">InstantMARK: Biometric Attendance</h3>
-                    <p class="project-description">An enterprise-grade multimodal authentication system integrating facial recognition and voice activity detection to automate highly secure attendance logging.</p>
-                    <div class="tech-stack">
-                        <span>Python</span><span>Supabase</span><span>Streamlit</span><span>scikit-learn</span><span>dlib</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://instantmark.online/" class="btn btn-primary" target="_blank"><i class="fas fa-external-link-alt"></i> Live App</a>
-                        <a href="https://github.com/ANIKETKUMAR77" class="btn btn-secondary" target="_blank"><i class="fab fa-github"></i> Source</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 2: Smart Agriculture -->
-            <div class="project-card modern-card reverse">
-                <div class="project-video">
-                    <div class="video-wrapper">
-<iframe src="https://www.youtube-nocookie.com/embed/FdgrE-RaLDU?controls=0&autoplay=1&mute=1&loop=1&playlist=FdgrE-RaLDU" title="Smart Agriculture Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <div class="project-badge">Deep Learning / Computer Vision</div>
-                    <h3 class="project-title">Smart Agriculture Disease Detection</h3>
-                    <p class="project-description">A full-stack diagnostic platform utilizing a fine-tuned ResNet50 neural network to classify 38 distinct crop diseases with real-time inference via a Flask REST API.</p>
-                    <div class="tech-stack">
-                        <span>PyTorch</span><span>Flask</span><span>JavaScript</span><span>ResNet50</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://crop-disease-deection.onrender.com/" class="btn btn-primary" target="_blank"><i class="fas fa-external-link-alt"></i> Live App</a>
-                        <a href="https://github.com/ANIKETKUMAR77" class="btn btn-secondary" target="_blank"><i class="fab fa-github"></i> Source</a>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- SKILLS SECTION -->
+    <!-- SKILLS -->
     <section class="skills" id="skills">
-        <div class="section-header">
-            <span class="sub-heading">My Expertise</span>
-            <h2 class="heading">Technical Arsenal</h2>
+        <div class="section-header reveal">
+            <span class="sub-heading">05 — Skills</span>
+            <h2 class="heading">Technical Skills</h2>
         </div>
         <div class="skills-grid">
-            
-            <div class="skill-category modern-card">
-                <div class="skill-icon-wrapper"><i class='bx bx-brain'></i></div>
-                <h3>AI & Machine Learning</h3>
-                <div class="skill-tags">
-                    <span>PyTorch</span><span>TensorFlow</span><span>Scikit-Learn</span><span>Pandas</span><span>NumPy</span><span>CNNs</span><span>SVM</span>
-                </div>
+            <div class="card skill-category reveal">
+                <div class="skill-icon"><i class="bx bx-brain"></i></div>
+                <h3>AI / ML &amp; NLP</h3>
+                <div class="skill-tags"><span>PyTorch</span><span>scikit-learn</span><span>NumPy</span><span>Pandas</span><span>HF Transformers</span><span>Sentence Transformers</span><span>spaCy</span><span>Embeddings</span><span>Transfer Learning</span><span>SVM</span></div>
             </div>
-
-            <div class="skill-category modern-card">
-                <div class="skill-icon-wrapper"><i class='bx bx-server'></i></div>
-                <h3>Backend & Databases</h3>
-                <div class="skill-tags">
-                    <span>Python</span><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Flask</span><span>Supabase</span>
-                </div>
+            <div class="card skill-category reveal">
+                <div class="skill-icon"><i class="bx bx-chip"></i></div>
+                <h3>LLM Fine-Tuning</h3>
+                <div class="skill-tags"><span>PEFT</span><span>QLoRA</span><span>DoRA</span><span>4-bit Quantization</span><span>Instruction Tuning</span><span>Tokenizer Auditing</span><span>Dataset Prep</span><span>Model Evaluation</span></div>
             </div>
-
-            <div class="skill-category modern-card">
-                <div class="skill-icon-wrapper"><i class='bx bx-code-alt'></i></div>
-                <h3>Frontend & Languages</h3>
-                <div class="skill-tags">
-                    <span>C++</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Streamlit</span>
-                </div>
+            <div class="card skill-category reveal">
+                <div class="skill-icon"><i class="bx bx-server"></i></div>
+                <h3>Backend &amp; APIs</h3>
+                <div class="skill-tags"><span>FastAPI</span><span>Flask</span><span>REST APIs</span><span>Request Validation</span><span>API Integration</span><span>LLD</span></div>
             </div>
-
-            <div class="skill-category modern-card">
-                <div class="skill-icon-wrapper"><i class='bx bx-git-branch'></i></div>
-                <h3>Core Subjects & Tools</h3>
-                <div class="skill-tags">
-                    <span>Git / GitHub</span><span>VS Code</span><span>Operating Systems</span><span>OOP</span><span>Computer Networks</span>
-                </div>
+            <div class="card skill-category reveal">
+                <div class="skill-icon"><i class="bx bx-data"></i></div>
+                <h3>Databases &amp; Auth</h3>
+                <div class="skill-tags"><span>PostgreSQL</span><span>MySQL</span><span>Supabase</span><span>JWT Auth</span><span>RBAC</span></div>
             </div>
+            <div class="card skill-category reveal">
+                <div class="skill-icon"><i class="bx bx-code-curly"></i></div>
+                <h3>Programming</h3>
+                <div class="skill-tags"><span>C / C++</span><span>Python</span><span>JavaScript</span><span>SQL</span></div>
+            </div>
+            <div class="card skill-category reveal">
+                <div class="skill-icon"><i class="bx bx-network-chart"></i></div>
+                <h3>Core CS</h3>
+                <div class="skill-tags"><span>DSA</span><span>OOP</span><span>Operating Systems</span><span>Computer Networks</span><span>DBMS</span><span>Distributed Systems</span></div>
+            </div>
+            <div class="card skill-category reveal">
+                <div class="skill-icon"><i class="bx bx-file"></i></div>
+                <h3>Document Processing</h3>
+                <div class="skill-tags"><span>PyMuPDF</span><span>PyPDF2</span><span>python-docx</span><span>Text Extraction</span><span>Parsing</span></div>
+            </div>
+            <div class="card skill-category reveal">
+                <div class="skill-icon"><i class="bx bx-terminal"></i></div>
+                <h3>Systems &amp; Tools</h3>
+                <div class="skill-tags"><span>Linux</span><span>Git / GitHub</span><span>VS Code</span></div>
+            </div>
+        </div>
 
+        <div class="achievements">
+            <div class="card achievement reveal">
+                <div class="ach-icon"><i class="bx bx-trophy"></i></div>
+                <div><h3>GATE CS 2025</h3><p>Qualified with a <strong>94.39 percentile</strong>.</p></div>
+            </div>
+            <div class="card achievement reveal">
+                <div class="ach-icon"><i class="bx bx-code-block"></i></div>
+                <div><h3>LeetCode</h3><p>Solved <strong>350+</strong> Data Structures &amp; Algorithms problems.</p></div>
+            </div>
+            <a class="card achievement reveal" href="certificates/winter-hacks-2026.png" target="_blank" rel="noopener">
+                <div class="ach-icon"><i class="bx bx-award"></i></div>
+                <div><h3>Winter Hacks 2026</h3><p>Participant, <strong>WeMakeDevs × AWS</strong> hackathon. <span class="ach-link">View certificate →</span></p></div>
+            </a>
         </div>
     </section>
 
-    <!-- CONTACT SECTION -->
+    <!-- CONTACT -->
     <section class="contact" id="contact">
-        <div class="section-header">
-            <span class="sub-heading">Contact Me</span>
-            <h2 class="heading">Let's Connect</h2>
+        <div class="section-header reveal">
+            <span class="sub-heading">06 — Contact</span>
+            <h2 class="heading">Let's Build Something</h2>
         </div>
         <div class="contact-container">
-            <div class="contact-info modern-card">
-                <h3>Get In Touch</h3>
-                <p>Currently open to new opportunities, collaborations, and challenging engineering roles.</p>
+            <div class="card contact-info reveal">
+                <h3>Get in touch</h3>
+                <p>I'm open to internships, full-time roles, research collaborations and interesting engineering problems.</p>
+                <a class="contact-item" href="mailto:aniket7720kumar@gmail.com">
+                    <div class="contact-icon"><i class="bx bx-envelope"></i></div>
+                    <div><h4>Email</h4><span>aniket7720kumar@gmail.com</span></div>
+                </a>
                 <div class="contact-item">
-                    <div class="contact-icon"><i class='bx bx-envelope'></i></div>
-                    <div>
-                        <h4>Email</h4>
-                        <span>aniket7720kumar@gmail.com</span>
-                    </div>
+                    <div class="contact-icon"><i class="bx bx-map"></i></div>
+                    <div><h4>Location</h4><span>VNIT Nagpur · Roorkee, India</span></div>
                 </div>
-                <div class="contact-item">
-                    <div class="contact-icon"><i class='bx bx-map'></i></div>
-                    <div>
-                        <h4>Location</h4>
-                        <span>NIT Nagpur, Maharashtra, India</span>
-                    </div>
-                </div>
+                <a class="contact-item" href="https://www.linkedin.com/in/aniket-kumar-50705b1a7/" target="_blank" rel="noopener">
+                    <div class="contact-icon"><i class="bx bxl-linkedin"></i></div>
+                    <div><h4>LinkedIn</h4><span>aniket-kumar</span></div>
+                </a>
             </div>
-            
-            <form id="contact-form" class="modern-card">
-                <input type="hidden" name="access_key" value="a070fb0e-5b07-4b26-ba68-f168f5eacb94">
-                <div class="input-box">
+
+            <form id="contact-form" class="card reveal">
+                <input type="hidden" name="access_key" value="e03d8b55-882f-4e83-9ad8-13764a529137">
+                <div class="input-row">
                     <input type="text" name="name" placeholder="Full Name" required>
                     <input type="email" name="email" placeholder="Email Address" required>
                 </div>
-                <div class="input-box">
-                    <input type="text" name="subject" placeholder="Subject">
-                </div>
-                <textarea name="message" cols="30" rows="6" placeholder="Your Message" required></textarea>
-                <button type="submit" class="btn btn-primary" id="submit-btn">Send Message <i class='bx bx-send'></i></button>
+                <input type="text" name="subject" placeholder="Subject">
+                <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn btn-primary" id="submit-btn">Send Message <i class="bx bx-send"></i></button>
             </form>
         </div>
     </section>
+    </main>
 
-    <!-- FOOTER -->
     <footer class="footer">
-        <div class="footer-text">
-            <p>Aniket Kumar &copy; 2026. Built with <i class='bx bxs-heart' style="color: #ef4444;"></i></p>
-        </div>
-        <div class="footer-iconTop">
-            <a href="#home" aria-label="Scroll to top"><i class='bx bx-up-arrow-alt'></i></a>
-        </div>
+        <p>© 2026 Aniket Kumar. Designed &amp; built with <i class="bx bxs-heart"></i></p>
+        <a href="#home" class="to-top" aria-label="Scroll to top"><i class="bx bx-up-arrow-alt"></i></a>
     </footer>
 
-    <!-- INTERACTIVE JAVASCRIPT -->
     <script>
-        // Navbar Toggle
-        const menuIcon = document.querySelector('#menu-icon');
+        // Mobile nav
+        const menuBtn = document.querySelector('#menu-icon');
         const navbar = document.querySelector('.navbar');
-        menuIcon.onclick = () => {
-            menuIcon.classList.toggle('bx-x');
+        menuBtn.addEventListener('click', () => {
             navbar.classList.toggle('active');
-        };
+            menuBtn.querySelector('i').classList.toggle('bx-x');
+        });
+        navbar.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+            navbar.classList.remove('active');
+            menuBtn.querySelector('i').classList.remove('bx-x');
+        }));
 
-        // Scroll Active Link & Sticky Header
-        const sections = document.querySelectorAll('section');
-        const navLinks = document.querySelectorAll('header nav a');
-        window.onscroll = () => {
+        // Sticky header, active link, progress bar
+        const header = document.querySelector('.header');
+        const progress = document.querySelector('.scroll-progress');
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.navbar a');
+        window.addEventListener('scroll', () => {
+            const y = window.scrollY;
+            header.classList.toggle('sticky', y > 30);
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            progress.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
             sections.forEach(sec => {
-                let top = window.scrollY;
-                let offset = sec.offsetTop - 100;
-                let height = sec.offsetHeight;
-                let id = sec.getAttribute('id');
-                if(top >= offset && top < offset + height) {
-                    navLinks.forEach(links => {
-                        links.classList.remove('active');
-                        document.querySelector('header nav a[href*=' + id + ']').classList.add('active');
-                    });
+                if (y >= sec.offsetTop - 140 && y < sec.offsetTop - 140 + sec.offsetHeight) {
+                    navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + sec.id));
                 }
             });
-            let header = document.querySelector('header');
-            header.classList.toggle('sticky', window.scrollY > 50);
-            menuIcon.classList.remove('bx-x');
-            navbar.classList.remove('active');
-        };
+        }, { passive: true });
 
-        // ScrollReveal Animations
-        ScrollReveal({ reset: false, distance: '40px', duration: 1000, delay: 100 });
-        ScrollReveal().reveal('.section-header, .home-content', { origin: 'bottom' });
-        ScrollReveal().reveal('.home-img, .contact-info', { origin: 'right' });
-        ScrollReveal().reveal('.project-card, .timeline-item', { origin: 'bottom', interval: 150 });
-        ScrollReveal().reveal('.skill-category, .stat-box', { origin: 'bottom', interval: 100 });
+        // Reveal on scroll + stat counters + gauges
+        const io = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (!e.isIntersecting) return;
+                e.target.classList.add('visible');
+                e.target.querySelectorAll('[data-count]').forEach(countUp);
+                io.unobserve(e.target);
+            });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-        // Typed.js Animation
-        new Typed('.multiple-text', {
-            strings: ['Intelligent AI Systems', 'Data Analytics Application', 'Deep Learning Models'],
-            typeSpeed: 60, backSpeed: 40, backDelay: 1500, loop: true
+        function countUp(el) {
+            const target = parseFloat(el.dataset.count);
+            const dec = parseInt(el.dataset.decimals || '0', 10);
+            const start = performance.now(), dur = 1400;
+            const step = now => {
+                const t = Math.min((now - start) / dur, 1);
+                const eased = 1 - Math.pow(1 - t, 3);
+                el.textContent = (target * eased).toFixed(dec);
+                if (t < 1) requestAnimationFrame(step);
+            };
+            requestAnimationFrame(step);
+        }
+
+        // Cursor spotlight on cards
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('pointermove', e => {
+                const r = card.getBoundingClientRect();
+                card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+                card.style.setProperty('--my', `${e.clientY - r.top}px`);
+            });
         });
 
-        // Web3Forms Form Submission
+        // Typed text
+        new Typed('.multiple-text', {
+            strings: ['fine-tuned LLMs.', 'NLP pipelines.', 'biometric AI systems.', 'scalable backends.'],
+            typeSpeed: 55, backSpeed: 30, backDelay: 1600, loop: true
+        });
+
+        // Contact form (Web3Forms)
         const form = document.getElementById('contact-form');
-        form.addEventListener('submit', function(e) {
+        const swalTheme = { background: '#0E1220', color: '#E6E9F2', confirmButtonColor: '#6366F1' };
+        form.addEventListener('submit', e => {
             e.preventDefault();
-            const submitBtn = document.getElementById('submit-btn');
-            const originalText = submitBtn.innerHTML;
-            submitBtn.innerHTML = "Sending... <i class='bx bx-loader-alt bx-spin'></i>";
-            submitBtn.disabled = true;
-
-            const formData = new FormData(form);
-            const object = Object.fromEntries(formData);
-            const json = JSON.stringify(object);
-
+            const btn = document.getElementById('submit-btn');
+            const original = btn.innerHTML;
+            btn.innerHTML = "Sending... <i class='bx bx-loader-alt bx-spin'></i>";
+            btn.disabled = true;
             fetch('https://api.web3forms.com/submit', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-                body: json
+                body: JSON.stringify(Object.fromEntries(new FormData(form)))
             })
-            .then(async (response) => {
-                let resJson = await response.json();
-                if (response.status == 200) {
-                    Swal.fire({ title: "Sent!", text: "Your message has reached me.", icon: "success", confirmButtonColor: '#2563EB' });
+            .then(async res => {
+                const json = await res.json();
+                if (res.status === 200) {
+                    Swal.fire({ ...swalTheme, title: 'Sent!', text: 'Thanks, your message has reached me.', icon: 'success' });
                     form.reset();
                 } else {
-                    Swal.fire({ title: "Error", text: resJson.message, icon: "error", confirmButtonColor: '#2563EB' });
+                    Swal.fire({ ...swalTheme, title: 'Error', text: json.message, icon: 'error' });
                 }
             })
-            .catch(() => Swal.fire({ title: "Error", text: "Something went wrong!", icon: "error", confirmButtonColor: '#2563EB' }))
-            .finally(() => {
-                submitBtn.innerHTML = originalText;
-                submitBtn.disabled = false;
-            });
+            .catch(() => Swal.fire({ ...swalTheme, title: 'Error', text: 'Something went wrong!', icon: 'error' }))
+            .finally(() => { btn.innerHTML = original; btn.disabled = false; });
         });
     </script>
 </body>
